@@ -1,5 +1,7 @@
 An example set of questions used by the Quizzl.me system.
 
+You can create it using the format below or using [the generator](https://www.quizzl.me/generate).
+
 ### About Parameters
 | Attribute        | Type           |  Description  | Default (If not included) |
 | ------------- | ------------- | ------------- | ------------- |
