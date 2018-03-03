@@ -21,6 +21,8 @@ Questions should be stored as a standard array, containing a JSON object for eac
 | correct | Integer      |    The index to the correct answer from the answers array. |
 | image | String      |  Image to display along with the current question. (Max 150px x 250px). Not required.|
 
+***
+
 ```javascript
 {  
    "about":{  
